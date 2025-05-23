@@ -2,7 +2,9 @@
 
 At its heart, Paper Trails blends satisfying, mail-sorting mechanics with light narrative discovery and problem solving. Players sort letters and parcels by hand, using a growing set of tools while gradually uncovering the personal stories of the village. Each delivery holds clues to the characters’ lives, with small choices and puzzles woven into the mail itself. The game emphasizes relaxation and immersion, there are no timers, no fail states, and players can decorate their charming post office to make it their own. The result is a peaceful, story-rich experience where every letter has meaning.
 
-Mail Sorting
+## Core Functionality / Mechanisms
+
+### Mail Sorting
 
 * Core Loop: Players manually sort letters and parcels by various criteria, region, urgency, sender, etc. using an expanding set of tools (stamps, ink pads, sorters, filing drawers).
 

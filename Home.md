@@ -8,7 +8,7 @@
 
 * Unique Selling Points
 
-Project Parameters
+[Project Parameters](https://github.com/KarlosEder/SD201_270049425/wiki/Project-Parameters)
 
 Gameplay Overview
 

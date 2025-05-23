@@ -2,11 +2,11 @@
 
 [Executive Summary](https://github.com/KarlosEder/SD201_270049425/wiki/Executive-Summary)
 
-> Mission Statement
+* Mission Statement
 
-> High Concept
+* High Concept
 
-> Unique Selling Points
+* Unique Selling Points
 
 Project Parameters
 

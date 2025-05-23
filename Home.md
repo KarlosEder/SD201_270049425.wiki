@@ -15,5 +15,3 @@
 * Core Functionality / Mechanisms
 
 * User Interface (UI)
-
-![StartScreen](https://github.com/user-attachments/assets/133f6e42-8060-4a6b-a2e4-910b171290a9)

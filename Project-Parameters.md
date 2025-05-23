@@ -18,4 +18,6 @@ Budget:  $4,550,000.00
 
 Software Supported: Unity, VisualStudio, GitHub
 
-Target Audience: Paper Trails is perfect for fans of wholesome games like A Short Hike, Unpacking, and Spiritfarer. It’s designed for players who value story, atmosphere, and intentional pacing, ideal for those looking to unwind after a long day or lose themselves in a world of gentle discovery.
+## Target Audience: 
+
+Paper Trails is perfect for fans of wholesome games like A Short Hike, Unpacking, and Spiritfarer. It’s designed for players who value story, atmosphere, and intentional pacing, ideal for those looking to unwind after a long day or lose themselves in a world of gentle discovery.

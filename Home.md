@@ -15,6 +15,7 @@
 * Core Functionality / Mechanisms
 
 ### [User Interface](https://github.com/KarlosEder/SD201_270049425/wiki/User-Interface)
+***
 
 
 ![StartScreen](https://github.com/user-attachments/assets/a72253e7-90a1-4b23-afbe-c6118b20b0c4)

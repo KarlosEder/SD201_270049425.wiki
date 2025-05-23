@@ -10,8 +10,8 @@
 
 [Project Parameters](https://github.com/KarlosEder/SD201_270049425/wiki/Project-Parameters)
 
-Gameplay Overview
+* Gameplay Overview
 
-Core Functionality / Mechanisms
+* Core Functionality / Mechanisms
 
-User Interface (UI)
+* User Interface (UI)

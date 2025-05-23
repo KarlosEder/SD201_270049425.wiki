@@ -17,4 +17,4 @@
 ### [User Interface](https://github.com/KarlosEder/SD201_270049425/wiki/User-Interface)
 ***
 
-<a href="url"><img src="https://github.com/user-attachments/assets/a72253e7-90a1-4b23-afbe-c6118b20b0c4" align="left" height="100" width="100" ></a>
+<a href="url"><img src="https://github.com/user-attachments/assets/a72253e7-90a1-4b23-afbe-c6118b20b0c4" align="left" height="100" width="200" ></a>

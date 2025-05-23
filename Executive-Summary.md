@@ -42,3 +42,5 @@ Engage in gentle problem solving that rewards curiosity and attention to detail,
 A Game Where Every Letter Matters
 
 Feel the joy of small discoveries. In Paper Trails, even the simplest letter could unlock a heartfelt moment or a charming surprise.
+***
+

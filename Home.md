@@ -1,6 +1,6 @@
 # Contents
 
-[Executive Summary](https://github.com/KarlosEder/SD201_270049425/wiki/Executive-Summary)
+# [Executive Summary](https://github.com/KarlosEder/SD201_270049425/wiki/Executive-Summary)
 
 * Mission Statement
 

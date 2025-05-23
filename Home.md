@@ -1,6 +1,6 @@
 # Contents
 
-Mission Statement
+[Mission Statement](https://github.com/KarlosEder/SD201_270049425/wiki/Executive-Summary)
 
 High Concept
 

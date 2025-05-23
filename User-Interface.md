@@ -15,4 +15,6 @@ For the UI design of Paper Trails, I went for a minimalist, diegetic-inspired ae
 
 ![Pause_Blocked](https://github.com/user-attachments/assets/e1326d8a-a180-419e-8c1b-77084d4729ff)
 
+## In-game HUD
 
+For the in-game HUD I want to keep everything as clean as possible so there will only be a cursor/reticle to make user interaction easier. Due to the games style and mechanics there is no need for HUD elements such as health bars, ammo, or currencies. I will instead integrate HUD elements such as movement or other controls into in-game physical interruptibles such as physical books or notes similar to how games like The Binding of Isaac.

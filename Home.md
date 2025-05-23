@@ -1,6 +1,6 @@
-# Contents
+## Contents
 
-## [Executive Summary](https://github.com/KarlosEder/SD201_270049425/wiki/Executive-Summary)
+### [Executive Summary](https://github.com/KarlosEder/SD201_270049425/wiki/Executive-Summary)
 
 * Mission Statement
 
@@ -8,10 +8,10 @@
 
 * Unique Selling Points
 
-## [Project Parameters](https://github.com/KarlosEder/SD201_270049425/wiki/Project-Parameters)
+### [Project Parameters](https://github.com/KarlosEder/SD201_270049425/wiki/Project-Parameters)
 
-## [Gameplay Overview](https://github.com/KarlosEder/SD201_270049425/wiki/Gameplay-Overview)
+### [Gameplay Overview](https://github.com/KarlosEder/SD201_270049425/wiki/Gameplay-Overview)
 
 * Core Functionality / Mechanisms
 
-## [User Interface](https://github.com/KarlosEder/SD201_270049425/wiki/User-Interface)
+### [User Interface](https://github.com/KarlosEder/SD201_270049425/wiki/User-Interface)

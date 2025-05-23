@@ -38,6 +38,8 @@ Meet an unforgettable cast of villagers, each with their own stories, secrets, a
 Light Puzzle-Solving with Emotional Payoff
 
 Engage in gentle problem solving that rewards curiosity and attention to detail, not with points, but with insight into the lives of others.
+***
+
 
 A Game Where Every Letter Matters
 

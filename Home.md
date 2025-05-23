@@ -10,7 +10,7 @@
 
 [Project Parameters](https://github.com/KarlosEder/SD201_270049425/wiki/Project-Parameters)
 
-Gameplay Overview
+[Gameplay Overview](https://github.com/KarlosEder/SD201_270049425/wiki/Gameplay-Overview)
 
 * Core Functionality / Mechanisms
 

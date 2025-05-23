@@ -12,7 +12,7 @@ At its heart, Paper Trails blends satisfying, mail-sorting mechanics with light 
 ***
 
 
-Character Interactions
+### Character Interactions
 
 * Light Narrative Threads: Mail reveals glimpses into villagers’ lives. Players slowly piece together relationships, rivalries, hopes, and secrets through the post.
 
@@ -22,7 +22,7 @@ Character Interactions
 ***
 
 
-Environmental Puzzles
+### Environmental Puzzles
 
 * Locked Boxes & Secret Messages: Occasionally, you'll receive odd packages or coded letters requiring a bit of deduction or attention to past deliveries.
 
@@ -31,7 +31,7 @@ Environmental Puzzles
 
 
 
-Post Office Customization
+### Post Office Customization
 
 * Decor & Upgrades: Use earned stamps or tokens to decorate the post office, upgrade furniture, or unlock cozy extras like a teapot, radio, or sleepy cat.
 
@@ -39,7 +39,7 @@ Post Office Customization
 ***
 
 
-No-Stress Structure
+### No-Stress Structure
 
 * No Fail States: Players can take their time. Days "end" when the player chooses to rest.
 

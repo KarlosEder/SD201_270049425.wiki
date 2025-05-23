@@ -8,56 +8,56 @@ Step into the gentle world of Paper Trails, a cozy, narrative-driven sorting gam
 
 ### Unique Selling Points
 
-**A Cozy Twist on Sorting Mechanics**
+* **A Cozy Twist on Sorting Mechanics**
 
-Experience the satisfaction of hand-sorting mail with evolving tools and intuitive mechanics, a fresh alternative to traditional cozy game loops like farming or crafting.
-***
-
-
-**Narrative Discovery Through Every Delivery**
-
-Uncover heartfelt stories and secrets hidden within letters and parcels. Each delivery brings a piece of the village's emotional tapestry to life.
-***
+* Experience the satisfaction of hand-sorting mail with evolving tools and intuitive mechanics, a fresh alternative to traditional cozy game loops like farming or crafting.
+* ***
 
 
-**First-Person Immersion in a Whimsical World**
+* **Narrative Discovery Through Every Delivery**
 
-Step directly into your post office in full 3D, interact with your environment, explore your workspace, and immerse yourself in a slow-living village vibe.
-***
-
-
-**Relaxation Without Pressure**
-
-No timers, no fail states, just a meditative, low-stress environment that lets you play at your own pace and enjoy the process.
-***
+* Uncover heartfelt stories and secrets hidden within letters and parcels. Each delivery brings a piece of the village's emotional tapestry to life.
+* ***
 
 
-**Personalized Post Office**
+* **First-Person Immersion in a Whimsical World**
 
-Decorate and customize your post office to reflect your unique style, adding a personal touch to your cozy workspace.
-***
-
-
-**Meaningful Gameplay Built on Human Connection**
-
-Where other cozy games focus on harvesting or building, Paper Trails centers on communication, delivering not just mail, but memories, emotions, and relationships.
-***
+* Step directly into your post office in full 3D, interact with your environment, explore your workspace, and immerse yourself in a slow-living village vibe.
+* ***
 
 
-**Quirky, Lovable Character**s
+* **Relaxation Without Pressure**
 
-Meet an unforgettable cast of villagers, each with their own stories, secrets, and heartfelt moments waiting to be discovered through their correspondence.
-***
-
-
-**Light Puzzle-Solving with Emotional Payoff**
-
-Engage in gentle problem solving that rewards curiosity and attention to detail, not with points, but with insight into the lives of others.
-***
+* No timers, no fail states, just a meditative, low-stress environment that lets you play at your own pace and enjoy the process.
+* ***
 
 
-**A Game Where Every Letter Matters**
+* **Personalized Post Office**
 
-Feel the joy of small discoveries. In Paper Trails, even the simplest letter could unlock a heartfelt moment or a charming surprise.
-***
+* Decorate and customize your post office to reflect your unique style, adding a personal touch to your cozy workspace.
+* ***
+
+
+* **Meaningful Gameplay Built on Human Connection**
+
+* Where other cozy games focus on harvesting or building, Paper Trails centers on communication, delivering not just mail, but memories, emotions, and relationships.
+* ***
+
+
+* **Quirky, Lovable Character**s
+
+* Meet an unforgettable cast of villagers, each with their own stories, secrets, and heartfelt moments waiting to be discovered through their correspondence.
+* ***
+
+
+* **Light Puzzle-Solving with Emotional Payoff**
+
+* Engage in gentle problem solving that rewards curiosity and attention to detail, not with points, but with insight into the lives of others.
+* ***
+
+
+* **A Game Where Every Letter Matters**
+
+* Feel the joy of small discoveries. In Paper Trails, even the simplest letter could unlock a heartfelt moment or a charming surprise.
+* ***
 

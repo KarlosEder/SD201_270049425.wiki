@@ -1,7 +1,5 @@
 # Contents
 
-Executive Summary
-
 Mission Statement
 
 High Concept

@@ -35,13 +35,13 @@ Quirky, Lovable Characters
 
 Meet an unforgettable cast of villagers, each with their own stories, secrets, and heartfelt moments waiting to be discovered through their correspondence.
 
-Light Puzzle-Solving with Emotional Payoff
+**Light Puzzle-Solving with Emotional Payoff**
 
 Engage in gentle problem solving that rewards curiosity and attention to detail, not with points, but with insight into the lives of others.
 ***
 
 
-A Game Where Every Letter Matters
+**A Game Where Every Letter Matters**
 
 Feel the joy of small discoveries. In Paper Trails, even the simplest letter could unlock a heartfelt moment or a charming surprise.
 ***
